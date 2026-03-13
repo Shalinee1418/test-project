@@ -1,0 +1,18 @@
+{
+    "name": "sarma/test-project",
+    "description": "This is a test project",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Sarma\\TestProject\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "shalineesharma",
+            "email": "shalineesharma1418@gmail.com"
+        }
+    ],
+    "require": {}
+}
